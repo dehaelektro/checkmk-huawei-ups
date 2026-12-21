@@ -57,7 +57,7 @@ Voltage, frequency and current measurements are collected without predefined ala
 
 ### Using the Checkmk Extension Package (MKP)
 
-1. Download the latest MKP file from the [Releases](https://github.com/schleicherdeha/checkmk-huawei-ups/releases) section.
+1. Download the latest MKP file from the [Releases](https://github.com/dehaelektro/checkmk-huawei-ups/releases) section.
 2. Open Checkmk.
 3. Navigate to **Setup → Maintenance → Extension packages**.
 4. Upload and enable the MKP file.
