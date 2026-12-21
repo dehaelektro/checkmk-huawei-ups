@@ -1,7 +1,7 @@
 {
     'author': 'DEHA IT',
     'description': 'SNMP monitoring of Huawei UPS2000 and Woehrle WI-KM-6K UPS using Huawei and RFC1628 MIBs.',
-    'download_url': 'https://github.com/schleicherdeha/checkmk-huawei-ups',
+    'download_url': 'https://github.com/dehaelektro/checkmk-huawei-ups',
     'files': {
         'cmk_addons_plugins': [
             'huawei_ups/agent_based/huawei_ups.py'
